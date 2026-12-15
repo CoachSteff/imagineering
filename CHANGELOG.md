@@ -2,7 +2,7 @@
 
 All notable changes to the Imagineering repository will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [1.0.1] - 2025-10-30
@@ -103,18 +103,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Planned
-- Visual assets and diagrams
-- Additional case studies
-- Framework integration templates
-- Video walkthroughs
-- Community contributions
+## [1.1.0] - 2026-12-15
 
-### Under Consideration
-- Multi-language support
-- Interactive web version
-- Mobile-optimized formats
-- Advanced facilitation guides
+### Added
+
+- `TRADEMARKS.md`: the CoachSteff name and signature are all rights reserved, the content stays CC BY-NC-SA 4.0 (B-001).
+- `BACKLOG.md` (B-001).
+- A README top with release, licence, brand and educational-example badges, and the educational-example notice (B-001).
+
+### Changed
+
+- `CONTRIBUTING.md` says the repository takes no contributions and may be copied under its licence (B-001).
+- Invitations to open issues, contribute or write by email are gone from the guides; the licensing contact stays in
+  `LICENSE.md` (B-001).
+- GitHub issues and projects are off, the repository has a homepage and topics (B-001).
+
+### Removed
+
+- `.claude/settings.local.json`, a local agent settings file that was committed by mistake (B-001).
+
+### Fixed
+
+- The Quickstart pointed to a `syllabus.md` that does not exist (B-001).
 
 ---
 
@@ -129,4 +139,6 @@ This project uses [Semantic Versioning](https://semver.org/):
 
 This changelog is part of the Imagineering repository, maintained by Steff Vanhaverbeke (CoachSteff) / CS Workx.
 
-For questions about changes or contributions, please contact info@csworkx.com.
+[Unreleased]: https://github.com/CoachSteff/imagineering/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/CoachSteff/imagineering/compare/v1.0.1...v1.1.0
+[1.0.1]: https://github.com/CoachSteff/imagineering/releases/tag/v1.0.1
