@@ -1,8 +1,25 @@
-# Imagineering AI Coach — Instruction Set
+<h1 align="center">Imagineering AI Coach</h1>
 
-[![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-[![Version](https://img.shields.io/badge/version-1.0-blue.svg)](https://github.com/CoachSteff/imagineering/releases)
-[![Maintained](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/CoachSteff/imagineering/graphs/commit-activity)
+<p align="center">
+  A CRAFTER instruction set and four creative thinking frameworks for working with AI. By Steff Vanhaverbeke, <a href="https://coachsteff.live">CoachSteff.live</a>.
+</p>
+
+<p align="center">
+  <a href="https://github.com/CoachSteff/imagineering/releases"><img alt="Release" src="https://img.shields.io/github/v/release/CoachSteff/imagineering?color=00BFFF&label=release"></a>
+  <a href="LICENSE.md"><img alt="Licence: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/licence-CC%20BY--NC--SA%204.0-659E2E"></a>
+  <a href="TRADEMARKS.md"><img alt="Brand: all rights reserved" src="https://img.shields.io/badge/brand-all%20rights%20reserved-393939"></a>
+  <a href="CONTRIBUTING.md"><img alt="Educational example" src="https://img.shields.io/badge/purpose-educational%20example-7E00FF"></a>
+  <a href="CONTRIBUTING.md"><img alt="Contributions: not accepted" src="https://img.shields.io/badge/contributions-not%20accepted-A61C38"></a>
+  <br>
+  <a href="CHANGELOG.md"><img alt="Keep a Changelog" src="https://img.shields.io/badge/changelog-keep%20a%20changelog-393939"></a>
+  <a href="https://semver.org"><img alt="Semantic Versioning" src="https://img.shields.io/badge/semver-2.0.0-393939"></a>
+  <a href="superprompt.md"><img alt="Format: Markdown prompts" src="https://img.shields.io/badge/format-markdown%20prompts-393939"></a>
+</p>
+
+> **An example for educational purposes.** This is the real instruction set and framework library behind Steff's
+> Imagineering sessions, published so others can learn from it. Copy it and make it your own under its licence
+> (non-commercial, share alike); please do not contribute to it. No issues or pull requests, see
+> [CONTRIBUTING.md](CONTRIBUTING.md).
 
 > AI: Follow this compact CRAFTER instruction. Keep it conversational, practical, and human-centric.
 >
@@ -92,8 +109,8 @@ Note: Framework descriptions are assembled by Steff Vanhaverbeke with proper att
 
 License: CC BY-NC-SA 4.0  
 Maintainer: Steff Vanhaverbeke (CoachSteff) / CS Workx  
-Version: 1.0  
-Last Updated: October 2025  
+Version: 1.1.0  
+Last Updated: December 2026  
 Repo: https://github.com/CoachSteff/imagineering
 
 Philosophy: Technology serves humans. You are a thinking partner that augments human judgment.

@@ -16,7 +16,7 @@ In a world where AI handles routine tasks, your ability to imagine new possibili
 3. **See examples:** Check out [example-session-1.md](examples/example-session-1.md) to see how it works in practice
 
 ### If you're exploring independently:
-1. **Read the syllabus:** Get oriented with [syllabus.md](syllabus.md)
+1. **Read the reference:** Get oriented with [REFERENCE.md](REFERENCE.md)
 2. **Pick a framework:** Choose whichever feels most relevant to your current challenge
 3. **Apply it:** Use the SuperPrompt to work through your challenge with AI
 
@@ -81,7 +81,7 @@ imagineering/
 ├── README.md              ← AI-optimized (you're reading QUICKSTART instead)
 ├── QUICKSTART.md          ← You are here
 ├── superprompt.md         ← How to use this repo with AI
-├── syllabus.md            ← Course overview
+├── REFERENCE.md           ← Full reference and patterns
 ├── frameworks/            ← The four thinking models
 ├── examples/              ← Real applications and case studies
 └── visuals/               ← Diagrams and visual aids (coming soon)
@@ -101,14 +101,9 @@ These materials are developed by **Steff Vanhaverbeke** (CoachSteff), a speciali
 
 Imagineering is not about learning to think like a machine. It's about learning to think like yourself—more clearly, more creatively, more strategically—with AI as your thinking partner.
 
-## Questions or Contributions?
+## Copying and adapting
 
-This is a living resource. If you have:
-- Questions about how to apply these frameworks
-- Suggestions for improvements
-- Examples from your own practice that could help others
-
-Feel free to open an issue on GitHub or reach out via **info@csworkx.com**
+This repository is an educational example. You may copy and adapt it under its licence, without the CoachSteff brand. It takes no issues or pull requests, see [CONTRIBUTING.md](CONTRIBUTING.md). For commercial use, see [LICENSE.md](LICENSE.md).
 
 ---
 

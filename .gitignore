@@ -71,3 +71,8 @@ drafts/
 # Personal notes (not for repo)
 notes/
 scratch/
+
+# Local agent settings
+.claude/settings.local.json
+HANDOVER.md
+handover/

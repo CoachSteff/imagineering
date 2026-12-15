@@ -735,8 +735,7 @@ Framework descriptions assembled by Steff Vanhaverbeke with attribution to origi
 All frameworks referenced for educational purposes under fair use principles.
 
 **Contact:**
-- Email: info@csworkx.com
-- LinkedIn: linkedin.com/in/steffvanhaverbeke
+- Web: https://coachsteff.live
 - GitHub: https://github.com/CoachSteff/imagineering
 
 ---

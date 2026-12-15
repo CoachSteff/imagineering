@@ -208,8 +208,7 @@ This folder contains visual aids and diagrams that support learning the Imaginee
 3. Add to repository
 4. Update documentation with image previews and usage examples
 
-**Contributors Welcome:**
-If you're a designer or visual thinker who wants to contribute visual assets to this project, please reach out via GitHub issues or email info@csworkx.com.
+**Contributions:** this repository takes no contributions, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ---
 
@@ -220,8 +219,8 @@ All visual assets in this folder are part of the Imagineering repository and lic
 When using these visuals:
 - Attribute to Steff Vanhaverbeke / CS Workx
 - Share modifications under the same license
-- Contact for commercial use permissions
+- Ask for commercial use permission as described in [LICENSE.md](../LICENSE.md)
 
 ---
 
-**Questions about visual assets?** Open a GitHub issue or email info@csworkx.com
+**Questions about commercial use of visual assets?** See [LICENSE.md](../LICENSE.md).
